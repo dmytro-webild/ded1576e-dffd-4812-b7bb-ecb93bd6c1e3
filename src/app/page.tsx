@@ -6,7 +6,7 @@ import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
 import FeatureCardTwentySeven from '@/components/sections/feature/FeatureCardTwentySeven';
 import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
-import HeroBillboardGallery from '@/components/sections/hero/HeroBillboardGallery';
+import HeroSplit from '@/components/sections/hero/HeroSplit';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import TestimonialCardSixteen from '@/components/sections/testimonial/TestimonialCardSixteen';
@@ -40,7 +40,7 @@ export default function LandingPage() {
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroBillboardGallery
+      <HeroSplit
       background={{ variant: "plain" }}
       title="Fast, Local Garage Door Repair in Grand Junction, CO"
       description="Mesa Door Systems provides trusted garage door repair, spring replacement, and expert installation for homeowners and businesses in Grand Junction, Clifton, and across Mesa County."
@@ -48,12 +48,10 @@ export default function LandingPage() {
         { text: "Call Today: (970) 555-0123", href: "tel:9705550123" },
         { text: "Free Estimate", href: "#contact" },
       ]}
-      mediaItems={[
-        { imageSrc: "http://img.b2bpic.net/free-photo/copy-space-man-using-map-orientation_23-2148383483.jpg", imageAlt: "Garage door repair expert in Grand Junction" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/woman-working-her-workshop-creative-invention_23-2149067188.jpg", imageAlt: "Garage door maintenance Clifton CO" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/abstract-minimal-background-with-floor_23-2149207720.jpg", imageAlt: "Residential garage door services Mesa County" },
-      ]}
+      imageSrc="http://img.b2bpic.net/free-photo/copy-space-man-using-map-orientation_23-2148383483.jpg"
+      imageAlt="Garage door repair expert in Grand Junction"
       mediaAnimation="slide-up"
+      imagePosition="right"
     />
   </div>
 
